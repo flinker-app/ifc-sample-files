@@ -1,0 +1,13 @@
+Cookie factory (GLB)
+
+aws-iot-twinmaker-samples
+Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+Source: https://github.com/aws-samples/aws-iot-twinmaker-samples/tree/f43414b4dce7765e412b2e6c0e6738a5b93f3663/src/workspaces/cookiefactory/scenes
+Licensed under the Apache License, Version 2.0 (LICENSE-Apache-2.0.txt).
+
+Changes by Flinker: placed CookieFactoryEnvironment.glb, CookieFactoryLine.glb (3 times),
+CookieFactoryMixer.glb (26 times) and CookieFactoryWaterTank.glb as the sample's CookieFactory.json
+scene does, and wrote them as one GLB with meshopt-compressed, quantized geometry and WebP textures.
+
+Amazon does not endorse this file or its use.

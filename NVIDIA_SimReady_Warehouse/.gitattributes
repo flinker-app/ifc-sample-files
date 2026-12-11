@@ -1,0 +1,2 @@
+# GitHub stores files of at most 100 MB, so the GLB is gzipped. Preserve it byte for byte.
+*.gz binary

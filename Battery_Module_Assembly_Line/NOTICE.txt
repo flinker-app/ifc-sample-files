@@ -1,0 +1,18 @@
+Battery module assembly line (GLB and USDZ)
+
+Prepared by Flinker from robot descriptions in MuJoCo Menagerie
+(https://github.com/google-deepmind/mujoco_menagerie, commit 526cc497b73413ecd990200b926be9357c6e6b26).
+Flinker posed the robots along a procedural conveyor line with stations, part tables, pallets and
+safety fencing, and converted the result to GLB and USDZ. The line layout and cell equipment are
+Flinker's own work, released under the Apache License 2.0.
+
+Robot models and their licenses:
+- Universal Robots UR5e and UR10e: derived from the ROS-Industrial Universal Robots description.
+  Copyright 2018 ROS Industrial Consortium. BSD 3-Clause License, see LICENSE-Universal-Robots.txt.
+- KUKA LBR iiwa 14: derived from the Drake iiwa description.
+  Copyright 2012-2022 Robot Locomotion Group @ CSAIL. BSD 3-Clause License, see LICENSE-KUKA-iiwa.txt.
+- FANUC CRX-5iA: derived from FANUC's public fanuc_description. Apache License 2.0, see LICENSE-FANUC.txt.
+- Franka Research 3: derived from Franka Robotics' public franka_description. Apache License 2.0,
+  with a BSD license from Willow Garage for parts of the description, see LICENSE-Franka.txt.
+
+Robot names and trademarks belong to their owners. The manufacturers do not endorse these files.
