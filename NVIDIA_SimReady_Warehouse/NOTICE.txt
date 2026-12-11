@@ -1,0 +1,12 @@
+SimReady warehouse (GLB)
+
+Based on the NVIDIA Physical AI SimReady Warehouse OpenUSD Dataset by NVIDIA Corporation
+(https://huggingface.co/datasets/nvidia/PhysicalAI-SimReady-Warehouse-01), licensed under the
+Creative Commons Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/).
+
+Changes by Flinker: composed physical_ai_simready_warehouse_01.usd and its referenced layers, including
+the SimReady MDL materials, left out the small hand-held props (Props/general/HandManipulation),
+simplified very dense meshes, re-encoded textures as WebP of up to 1024 px and wrote the result as one GLB.
+The GLB is stored gzip-compressed; unpack it with gzip or 7-Zip before opening it in other software.
+
+NVIDIA does not endorse this file or its use.
